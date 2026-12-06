@@ -1,2 +1,5 @@
-# before-you-contact-it
-Basic Windows troubleshooting for everyday users, with help for slow computers, internet connections, printers, and preparing useful information for IT support.
+# Before You Contact IT
+
+Made for work and class.
+
+A basic Windows troubleshooting guide for everyday users. Covers slow computers, internet issues, printers, and what to include when contacting IT.
