@@ -3,16 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Check which sites and apps are affected, look at your Windows connection status and gather useful details for IT.">
     <title>Internet Issues | Before You Contact IT</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body id="top">
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <header>
-        <div class="site-name">Before You Contact IT</div>
+        <a class="site-name" href="index.html">Before You Contact IT</a>
         <p>Basic computer help for everyday users</p>
     </header>
-    <nav aria-label="Primary navigation">
+    <nav class="primary-navigation" aria-label="Primary navigation">
         <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="slow-computers.html">Slow Computers</a></li>
@@ -23,32 +24,57 @@
     </nav>
     <main id="main-content" tabindex="-1">
         <div class="page-intro">
-            <p class="page-label">Connection troubleshooting</p>
             <h1>Internet Issues</h1>
-            <h2>Connected, but nothing loads?</h2>
-            <p>This page will help users describe a connection problem and try basic checks.</p>
+            <p class="intro-lead">Connected, but nothing loads?</p>
+            <p>Work out how much is affected before changing anything. One website having trouble and several apps losing their connection are useful clues for IT.</p>
         </div>
-        <section>
+        <nav class="section-navigation" aria-label="On this page">
+            <ul>
+                <li><a href="#affected">Find what is affected</a></li>
+                <li><a href="#connection">Check the connection</a></li>
+                <li><a href="#record">Record the result</a></li>
+                <li><a href="#get-help">Get help</a></li>
+            </ul>
+        </nav>
+        <section id="affected">
             <h2>1. Find out what is affected</h2>
-            <div class="text-placeholder">Draft space: explain how to compare one website with another and note whether other apps have the same problem.</div>
+            <ol>
+                <li>Check the address of the page you were trying to open, then refresh it once.</li>
+                <li>Try another familiar website that you normally use.</li>
+                <li>Check whether another app, such as your work email, can connect.</li>
+            </ol>
+            <p>Write down which sites or apps work. A problem limited to one service may need a different fix from a connection affecting the whole computer.</p>
+            <p>If other people are nearby, ask whether they are having the same issue. Use your own account and device for testing.</p>
         </section>
-        <section>
+        <section id="connection">
             <h2>2. Check the connection</h2>
-            <div class="text-placeholder">Draft space: look at the connection indicator and check that an existing network cable is connected. Do not change company network settings.</div><figure><div class="image-placeholder">Screenshot placeholder: connection indicator</div><figcaption>Planned image: a sample connection indicator, without private network details.</figcaption></figure>
+            <p>Press <kbd>Windows</kbd> + <kbd>I</kbd> to open Settings, then choose <strong>Network &amp; internet</strong>. Note the connection status Windows shows.</p>
+            <ul>
+                <li><strong>Using Wi-Fi?</strong> Check that Wi-Fi is on, airplane mode is off, and your usual approved network is selected.</li>
+                <li><strong>Using a cable?</strong> Check that your existing Ethernet cable is seated at the computer or dock. Check the dock's power connection too.</li>
+                <li><strong>Working remotely?</strong> Note whether your approved work VPN is connected and whether public websites still load.</li>
+            </ul>
+            <p class="note">On a work computer, leave router, VPN, security and network configuration changes to IT. Report a missing connection option or an administrator prompt.</p>
         </section>
-        <section>
+        <section id="record">
             <h2>3. Note what you see</h2>
-            <div class="text-placeholder">Draft space: examples of connection messages and a short checklist of details to record.</div>
+            <p>Write down messages such as “No internet” or “Can't connect to this network” exactly as they appear. Being connected to Wi-Fi can still leave you with a problem reaching a website or work service.</p>
+            <p>If the basic checks have not helped, save your work and <a href="slow-computers.html#restart">restart the computer</a>. After signing in, test the same website or app again and record the result.</p>
+            <p>Include whether you are at home or onsite, whether you are using Wi-Fi or a cable, when the issue started, and which services are affected.</p>
         </section>
-        <section>
+        <section id="get-help">
             <h2>When to contact IT</h2>
-            <p>Tell IT whether you are working at home or onsite and whether the problem affects one website or several.</p><a class="button-link" href="contact-it.html">What to send IT</a>
+            <p>Contact IT if the connection keeps dropping, a work service stays unavailable, or several people are affected. If you are offline, use your organization's approved phone number or another available support channel.</p>
+            <a class="button-link" href="contact-it.html">What to send IT</a>
+            <p class="reference">Microsoft explains the connection indicators and additional Windows checks.</p>
+            <p class="reference-links"><a href="https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows">Windows Wi-Fi connection help</a></p>
         </section>
     </main>
     <footer>
         <p>Created by Casey · Before You Contact IT</p>
         <p>Basic troubleshooting and helpful information to gather before contacting IT.</p>
         <a href="index.html">Return to home</a>
+        <a href="#top">Back to top</a>
     </footer>
 </body>
 </html>

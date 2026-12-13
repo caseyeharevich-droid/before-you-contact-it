@@ -3,16 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Check the selected printer, read its display and look at the Windows print queue before asking IT for help.">
     <title>Printer Problems | Before You Contact IT</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body id="top">
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <header>
-        <div class="site-name">Before You Contact IT</div>
+        <a class="site-name" href="index.html">Before You Contact IT</a>
         <p>Basic computer help for everyday users</p>
     </header>
-    <nav aria-label="Primary navigation">
+    <nav class="primary-navigation" aria-label="Primary navigation">
         <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="slow-computers.html">Slow Computers</a></li>
@@ -23,32 +24,58 @@
     </nav>
     <main id="main-content" tabindex="-1">
         <div class="page-intro">
-            <p class="page-label">Printing troubleshooting</p>
             <h1>Printer Problems</h1>
-            <h2>Sent a job, but nothing printed?</h2>
-            <p>This page will cover basic printer checks without changing drivers or company settings.</p>
+            <p class="intro-lead">Sent a job, but nothing printed?</p>
+            <p>Start with the printer you selected and the message on its display. Check the queue before sending the document again so you can keep track of the copies waiting to print.</p>
         </div>
-        <section>
+        <nav class="section-navigation" aria-label="On this page">
+            <ul>
+                <li><a href="#selection">Check the selection</a></li>
+                <li><a href="#printer">Check the printer</a></li>
+                <li><a href="#queue">Look at the queue</a></li>
+                <li><a href="#get-help">Get help</a></li>
+            </ul>
+        </nav>
+        <section id="selection">
             <h2>1. Check the selected printer</h2>
-            <div class="text-placeholder">Draft space: explain how to confirm the intended printer before sending another job.</div><figure><div class="image-placeholder">Screenshot placeholder: printer selection</div><figcaption>Planned image: sample print dialog with a fictional printer and document name.</figcaption></figure>
+            <p>Open the app's print options and read the selected printer name. Compare it with the name or location label on the printer you meant to use.</p>
+            <p>A destination such as <strong>Microsoft Print to PDF</strong> saves a file. Choose your intended physical printer when you need a paper copy.</p>
+            <p>If your normal work printer has disappeared from the list, note its name and ask IT to check it.</p>
         </section>
-        <section>
+        <section id="printer">
             <h2>2. Look at the printer itself</h2>
-            <div class="text-placeholder">Draft space: check the displayed message and visible paper supply. Leave unfamiliar maintenance steps to IT.</div>
+            <ul>
+                <li>Check that the printer has power and read any message on its display.</li>
+                <li>Look for an empty paper tray, an open cover, or a paper size message.</li>
+                <li>Follow the printer's displayed user instructions for routine steps you are familiar with.</li>
+                <li>For secure printing, check whether your job is waiting for your usual release or badge sign-in.</li>
+            </ul>
+            <p>Keep the printer name and exact message together in your notes. Ask IT for help with unfamiliar maintenance or a jam you cannot easily clear using the printer's instructions.</p>
         </section>
-        <section>
-            <h2>3. Record the problem</h2>
-            <div class="text-placeholder">Draft space: note the printer name, message, and whether other people are affected. Avoid sending the same job repeatedly.</div>
+        <section id="queue">
+            <h2>3. Look at the print queue</h2>
+            <ol>
+                <li>Open <strong>Start</strong>, then <strong>Settings</strong>.</li>
+                <li>Choose <strong>Bluetooth &amp; devices</strong>, then <strong>Printers &amp; scanners</strong>.</li>
+                <li>Select the printer you used, then choose <strong>Open print queue</strong>.</li>
+                <li>Look for your document and note whether it is waiting, printing, or showing an error.</li>
+            </ol>
+            <p>Check with nearby coworkers to see whether their jobs are affected too. Give IT the queue status and the time you sent your job.</p>
+            <p class="note">Leave other people's queued documents in place. If your job stays stuck, let IT check the queue before sending more copies or changing printer settings.</p>
         </section>
-        <section>
+        <section id="get-help">
             <h2>When to contact IT</h2>
-            <p>Include the printer's name or location and any message shown on its screen.</p><a class="button-link" href="contact-it.html">What to send IT</a>
+            <p>Contact IT if the printer stays offline, your job remains stuck, or routine checks do not clear the message. Include the printer's name or location, the app you printed from, the display message, and the queue status.</p>
+            <a class="button-link" href="contact-it.html">What to send IT</a>
+            <p class="reference">Microsoft provides the Windows menu path and more information about queued jobs.</p>
+            <p class="reference-links"><a href="https://support.microsoft.com/en-us/windows/hardware/printer/view-a-printer-s-print-queue-in-windows">View a printer's print queue in Windows</a></p>
         </section>
     </main>
     <footer>
         <p>Created by Casey · Before You Contact IT</p>
         <p>Basic troubleshooting and helpful information to gather before contacting IT.</p>
         <a href="index.html">Return to home</a>
+        <a href="#top">Back to top</a>
     </footer>
 </body>
 </html>

@@ -3,16 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Narrow down a slow Windows computer, save your work, restart and record what happens before contacting IT.">
     <title>Slow Computers | Before You Contact IT</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body id="top">
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <header>
-        <div class="site-name">Before You Contact IT</div>
+        <a class="site-name" href="index.html">Before You Contact IT</a>
         <p>Basic computer help for everyday users</p>
     </header>
-    <nav aria-label="Primary navigation">
+    <nav class="primary-navigation" aria-label="Primary navigation">
         <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="slow-computers.html" aria-current="page">Slow Computers</a></li>
@@ -23,32 +24,61 @@
     </nav>
     <main id="main-content" tabindex="-1">
         <div class="page-intro">
-            <p class="page-label">Windows troubleshooting</p>
             <h1>Slow Computers</h1>
-            <h2>When everything takes too long</h2>
-            <p>This page will walk through basic checks for a slow Windows computer.</p>
+            <p class="intro-lead">When everything takes too long</p>
+            <p>Start by figuring out what is slow. A problem with one document gives IT different information from a computer that takes a long time to do anything.</p>
         </div>
-        <section>
+        <nav class="section-navigation" aria-label="On this page">
+            <ul>
+                <li><a href="#describe">Describe the problem</a></li>
+                <li><a href="#restart">Restart</a></li>
+                <li><a href="#check-again">Check again</a></li>
+                <li><a href="#get-help">Get help</a></li>
+            </ul>
+        </nav>
+        <section id="describe">
             <h2>1. Describe what is slow</h2>
-            <p>Is the whole computer slow, or only one program?</p><div class="text-placeholder">Draft space: questions and examples to help narrow down the problem.</div>
+            <p>Think about the last thing you tried to do. Write down which app you were using and what took longer than usual.</p>
+            <ul>
+                <li>Does typing lag, or does a program take a long time to open?</li>
+                <li>Does it happen with one file, one app, or several apps?</li>
+                <li>Did it start today, after signing in, or after a particular action?</li>
+            </ul>
+            <p>If only websites are slow, also try the checks on the <a href="internet.html">Internet Issues page</a>.</p>
         </section>
-        <section>
+        <section id="restart">
             <h2>2. Save your work and restart</h2>
-            <div class="text-placeholder">Draft space: restart instructions and what to check afterward. Explain the difference between Restart and simply closing the laptop.</div><figure><div class="image-placeholder">Screenshot placeholder: Windows power menu</div><figcaption>Planned image: show where to find Restart. Use a demonstration computer with no private information.</figcaption></figure>
+            <ol>
+                <li>Save open documents and finish any file transfers.</li>
+                <li>Close apps and browser tabs you have finished using.</li>
+                <li>Open <strong>Start</strong>, choose <strong>Power</strong>, then choose <strong>Restart</strong>.</li>
+                <li>Let Windows finish restarting, sign in, and open the app you need.</li>
+            </ol>
+            <p>Choose the Restart option so Windows closes and loads again. Sleep keeps your current session available to resume.</p>
+            <p class="note">If Windows is showing an update in progress, let it finish. If an app will not let you save or the computer stops responding, tell IT before forcing it to turn off.</p>
         </section>
-        <section>
+        <section id="check-again">
             <h2>3. Check what happens afterward</h2>
-            <div class="text-placeholder">Draft space: simple checks for open programs and whether the same issue returns.</div>
+            <p>Open the app you had trouble with and try the same action once. Keep other apps closed while you check so you can describe what happens clearly.</p>
+            <p>Record whether it works normally, stays slow, or improves for a while and then slows down again. If there is an error, copy the exact wording or <a href="contact-it.html#screenshots">capture a screenshot</a>.</p>
+            <p>For example, “The spreadsheet takes about a minute to open after a restart” gives IT something specific to investigate.</p>
         </section>
-        <section>
+        <section id="get-help">
             <h2>When to contact IT</h2>
-            <p>If the issue continues, note which programs are affected and whether restarting changed anything.</p><a class="button-link" href="contact-it.html">What to send IT</a>
+            <p>Ask for help if the slowdown keeps coming back, stops you from working, or comes with repeated freezes or errors. Include the device name or asset tag if you have it, the affected apps, and the results of your restart.</p>
+            <a class="button-link" href="contact-it.html">What to send IT</a>
+            <p class="reference">Windows help is available from Microsoft.</p>
+            <ul class="reference-links">
+                <li><a href="https://support.microsoft.com/en-us/windows/experience/restart-reboot-your-pc">Restart your PC</a></li>
+                <li><a href="https://support.microsoft.com/en-us/windows/experience/performance-optimization/tips-to-improve-pc-performance-in-windows">Tips to improve PC performance</a></li>
+            </ul>
         </section>
     </main>
     <footer>
         <p>Created by Casey · Before You Contact IT</p>
         <p>Basic troubleshooting and helpful information to gather before contacting IT.</p>
         <a href="index.html">Return to home</a>
+        <a href="#top">Back to top</a>
     </footer>
 </body>
 </html>

@@ -3,16 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Prepare a useful IT support request with the problem, steps tried, restart results and a screenshot with enough context.">
     <title>Contacting IT | Before You Contact IT</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body id="top">
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <header>
-        <div class="site-name">Before You Contact IT</div>
+        <a class="site-name" href="index.html">Before You Contact IT</a>
         <p>Basic computer help for everyday users</p>
     </header>
-    <nav aria-label="Primary navigation">
+    <nav class="primary-navigation" aria-label="Primary navigation">
         <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="slow-computers.html">Slow Computers</a></li>
@@ -23,32 +24,76 @@
     </nav>
     <main id="main-content" tabindex="-1">
         <div class="page-intro">
-            <p class="page-label">Preparing your support request</p>
             <h1>Contacting IT</h1>
-            <h2>Give IT the full picture</h2>
+            <p class="intro-lead">Give IT the full picture</p>
             <p>A useful description helps IT understand what happened, even when remote support is available.</p>
         </div>
-        <section>
+        <nav class="section-navigation" aria-label="On this page">
+            <ul>
+                <li><a href="#include">What to include</a></li>
+                <li><a href="#screenshots">Screenshots</a></li>
+                <li><a href="#example">Example request</a></li>
+                <li><a href="#send">Send your request</a></li>
+            </ul>
+        </nav>
+        <section id="include">
             <h2>What to include</h2>
-            <ul><li>What you were trying to do.</li><li>Which program or device was involved.</li><li>What happened and when it started.</li><li>What you already tried, including whether you restarted.</li></ul><div class="text-placeholder">Draft space: expand this checklist with a short example request.</div>
+            <ul>
+                <li><strong>The task.</strong> What were you trying to do just before the problem?</li>
+                <li><strong>The device and app.</strong> Include the computer's asset tag or name if available, the app, and any printer involved.</li>
+                <li><strong>The problem.</strong> Give the exact message and roughly when it first appeared.</li>
+                <li><strong>The scope.</strong> Say whether it affects one file, several apps, or other people too.</li>
+                <li><strong>The checks.</strong> List what you already tried and the result of each step, including whether you chose Restart.</li>
+                <li><strong>The impact.</strong> Explain what work you cannot finish and any deadline IT should know about.</li>
+            </ul>
+            <p>Describe what actually happened, even if you are unsure whether a step caused it. An honest account gives IT a useful starting point.</p>
         </section>
-        <section>
+        <section id="screenshots">
             <h2>Screenshots that show enough context</h2>
-            <p>Show enough of the screen to explain the issue, not just a tiny cropped error. Before sharing, close or hide passwords, customer information, and anything confidential. Follow workplace policy.</p><figure><div class="image-placeholder">Screenshot placeholder: fictional example with surrounding context</div><figcaption>Planned image: an example made for this guide, not a screenshot from work.</figcaption></figure>
+            <p>Keep the app name, the action you were taking, and the full error visible. A full-screen capture can show how those details fit together.</p>
+            <ol>
+                <li>Close or hide passwords, customer records, private messages and other confidential information before capturing the screen.</li>
+                <li>Press <kbd>Windows</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> to open Snipping Tool's capture controls.</li>
+                <li>Choose <strong>Full screen</strong> when the screen is safe to share.</li>
+                <li>Open the capture preview, check the entire image, and save it to attach through your approved support channel.</li>
+            </ol>
+            <p>If the screen contains information you cannot share, ask IT how to provide it securely. You can still send the app name, action and error wording as text.</p>
+            <figure class="context-example">
+                <div class="example-screen">
+                    <p class="example-title">Example app &middot; Sample report</p>
+                    <dl>
+                        <dt>Action</dt>
+                        <dd>Printing a report</dd>
+                        <dt>Selected printer</dt>
+                        <dd>Office Printer 1</dd>
+                        <dt>Message</dt>
+                        <dd>Printer is offline</dd>
+                    </dl>
+                </div>
+                <figcaption>A fictional screen example. Keeping the app, printer selection and message together gives IT the context to investigate.</figcaption>
+            </figure>
+            <p class="reference-links"><a href="https://support.microsoft.com/en-us/windows/apps/use-snipping-tool-to-capture-screenshots">Microsoft's Snipping Tool instructions</a></p>
         </section>
-        <section>
+        <section id="example">
             <h2>Example of a useful description</h2>
-            <div class="text-placeholder">Draft space: sample message that includes the problem, what the user was doing, and what they tried. This is an example, not a working ticket form.</div>
+            <p>This fictional request includes the task, device, timing and checks.</p>
+            <blockquote>
+                <p>I'm working onsite on computer DEMO-014. At about 11 AM, I tried to print a sample report from the Example app to Office Printer 1. Windows shows “Printer is offline” and my job is still in the queue.</p>
+                <p>I checked the selected printer, confirmed it has power and paper, and restarted my computer. The job still has the same status. A coworker using the same printer has a job waiting too. I attached a screenshot with the printer name and message visible. I need the report for a meeting this afternoon.</p>
+            </blockquote>
         </section>
-        <section>
+        <section id="send">
             <h2>Ready to ask for help?</h2>
-            <p>Use your organization's normal support process. This site does not collect information or submit tickets.</p><a class="button-link" href="index.html">Back to the guide</a>
+            <p>Send your description and any safe screenshots through your organization's normal ticket system, email or phone process. This website is an informational guide. Submit your request through the support channel your organization provides.</p>
+            <p>Keep any ticket number so you can follow up and add new details. If restarting fixed the issue, include that result if you still need to report it.</p>
+            <a class="button-link" href="index.html">Back to the guide</a>
         </section>
     </main>
     <footer>
         <p>Created by Casey · Before You Contact IT</p>
         <p>Basic troubleshooting and helpful information to gather before contacting IT.</p>
         <a href="index.html">Return to home</a>
+        <a href="#top">Back to top</a>
     </footer>
 </body>
 </html>
